@@ -1,18 +1,6 @@
---[[
-__   __ _____  _______   _
-\ \ / // __  \|___  / | | |
- \ V / `' / /'   / /| | | |
- /   \   / /    / / | | | |
-/ /^\ \./ /___./ /__| |_| |
-\/   \/\_____/\_____/\___/
-
-          Created by: @x2zu
-      Discord: https://discord.com/invite/ZJFjVxFjwa
-  in the end you ended up here to take my idea
-punya ide kembangin idiot bukan copy paste bego idiotttttt
-]]
 local creatorId = game.CreatorId
 local communityCreators = {
+    [943135088]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/snipe-for-animals.lua?v=21688b75836b',
     [1084602234]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/100-miles-down-the-river.lua?v=f21ad01f480c',
     [406621119]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/barber-empire.lua?v=03201b8e34bd',
     [87770135]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/wings-fight.lua?v=9a0f9517475e',
