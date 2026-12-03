@@ -1,5 +1,6 @@
 local creatorId = game.CreatorId
 local communityCreators = {
+    [1091998987]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/upd-highway-racing.lua?v=3ebb961f0379',
     [943135088]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/snipe-for-animals.lua?v=21688b75836b',
     [1084602234]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/100-miles-down-the-river.lua?v=f21ad01f480c',
     [406621119]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/barber-empire.lua?v=03201b8e34bd',
