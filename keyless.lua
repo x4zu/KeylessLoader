@@ -1,5 +1,6 @@
 local creatorId = game.CreatorId
 local communityCreators = {
+    [636215702]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/chessblox-update-2.lua?v=ac9e438af53b',
     [64775210]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/upd-rojek-simulator.lua?v=36b918fce060',
     [4372130]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/blox-fruits.lua?v=6b1946938588',
     [1091998987]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/upd-highway-racing.lua?v=3ebb961f0379',
