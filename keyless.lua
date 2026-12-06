@@ -4,7 +4,7 @@ local communityCreators = {
     [64775210]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/upd-rojek-simulator.lua?v=56fcfe28a000',
     [4372130]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/blox-fruits.lua?v=6b1946938588',
     [1091998987]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/upd-highway-racing.lua?v=3ebb961f0379',
-    [943135088]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/snipe-for-animals.lua?v=bf081953fe27',
+    [943135088]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/snipe-for-animals.lua?v=39f2430af6fb',
     [1084602234]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/100-miles-down-the-river.lua?v=f21ad01f480c',
     [406621119]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/barber-empire.lua?v=03201b8e34bd',
     [87770135]    = 'https://raw.githubusercontent.com/x4zu/KeylessScript/main/scripts/wings-fight.lua?v=9a0f9517475e',
